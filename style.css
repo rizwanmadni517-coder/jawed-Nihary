@@ -1,0 +1,468 @@
+body{
+    margin: 0px;
+
+}
+ .navber_top{
+    width: 100vw;
+     margin-top: 10px;
+     margin-bottom: 10px;
+     height: 8vh; 
+  
+    }  
+    .cal-mal{
+        display: flex;
+        padding-left: 20px;
+        margin-left: 10px;
+        padding-top: 5px;
+}
+.cal-mal i{
+    padding-right: 5px;
+}
+.location{
+    padding-left: 15px;
+    margin-left: 15px;
+    width: 200PX;
+    height: 30PX;
+    /* border: 1PX solid red; */
+    padding-top: 12PX ;
+    color: #FFF;
+    background-color: orange;
+    border-radius: 5px;
+}
+.location i{
+    padding-right: 5px;
+}
+.cal_number{
+    padding-left: 15px;
+    margin-left: 15px;
+    width: 200PX;
+    height: 30PX;
+    /* border: 1PX solid red; */
+    padding-top: 12PX ;
+    color: #FFF;
+    background-color: orange;
+    border-radius: 5px;
+
+}
+.card_rigth{
+    color: orange;
+    margin-left:auto;
+    width: 150PX;
+    height: 30PX;
+    /* border: 1PX solid red; */
+    padding-top: 12PX ;
+    font-weight: 1200px;
+}
+.slid_bar{
+    /* border: 1px solid red; */
+    display: flex;
+    position: relative;
+    margin-top: 10px;
+    width: 100vw;
+    height: 100vh;
+}
+.logo{
+   position: absolute;
+    left: 50%;
+    top: -60px;
+    transform: translateX(-50%);
+}
+.silaid_pic img{
+    height: 100%;
+    width: 100vw;
+}
+.card_left{
+    height: 50px;
+    background-color: black;
+    position: absolute;
+    top: 45%;
+    color: #FFF;
+    padding-left: 50px;
+    padding-right: 25px;
+    padding-top: 35px; 
+    border-top-right-radius:20px ;
+   border-bottom-right-radius: 20px;
+
+}
+.card_rigth1{
+    position: absolute;
+    background-color: black;
+    top: 45%;
+    right: 0;
+    color: #FFF;
+    height: 50px;
+    padding-left: 25px;
+    padding-right: 50px;
+    padding-top: 35px; 
+     border-top-left-radius:20px ;
+   border-bottom-left-radius: 20px;
+}
+.ayes{
+    position: absolute;
+    bottom: 30px;      /* ہمیشہ نیچے رہے گا */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;         /* درمیان کا فاصلہ */
+}
+.left, .right{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: white;
+    border: 1px solid black;
+}
+.nav_bottom{
+ width: 100%;
+ background-color: orange;
+ height: 50px;
+ position: absolute;
+ top: 700px;
+}
+ul{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    height: 30px;
+    
+    /* width: 30px; */
+}
+li:hover{
+    background-color: black;
+    color: orange;
+}
+li{
+    margin-left: 5PX;
+    list-style: none;
+    /* padding-left: 80px; */
+    /* border: 1px solid red; */
+    padding-left: 10px;
+    
+}
+.search_bar{
+    width: 1100px;
+    border: 1px solid orange;
+    height: 40px;
+    margin-top: 80px;
+    margin-left: 140px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding-left: 15px; 
+}
+
+.search_bar input{
+    width: 900px;
+    height: 30px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    /* border: 1px solid red; */
+}
+.input1{
+    display: flex;
+
+    
+}
+.right2{
+    /* border: 1px solid red; */
+    border-radius: 100%;
+    padding-left: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 8px;
+    margin-left: 150px;
+    background-color: orange;
+}
+.papular_items{
+    margin-left: 120px;
+}
+.four{
+    display: flex;
+    /* border: 1px solid red; */
+}
+.box{
+    width: 1770px;
+    /* border: 1px solid red; */
+    margin: 5px; 
+    /* height: 200px; */
+    display: flex;
+    justify-content: center; 
+    margin-left: 110px;
+}
+.box1{
+    /* border: 1px solid red; */
+    width: 500px;
+}
+.img_nihari{
+    background-image: url("./pic/box1.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 320px;
+    height: 350px;
+box-shadow: 0 0 30px rgba(0,0,0,0.25);
+    position: relative;
+    border-radius: 15px;
+}
+
+.box p{
+    height: 30px;
+    width: 70px;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+}
+.price{
+    position: absolute;
+    /* top: 210px; */
+    top: 290px;
+    left: 160px;
+    width: 100px;
+    border-radius: 25px;
+   padding-left: 5px;
+    font-weight: 800;
+    height: 25px;
+    padding-left: 5px;
+    padding-top: 10px;
+   box-shadow: 0px 0px 50px gray;
+}
+/* .img_nihari1{
+    background-image: url("./pic/box2.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 350px;
+    height: 350px;
+    box-shadow: 0px 0px 10px gray;
+    position: relative;
+    border-radius: 15px;
+    top: 5px;
+    margin-left: 15px;
+} */
+.price1{
+    position: absolute;
+   top: 290px;
+    left: 140px;
+    width: 100px;
+     height: 25px;
+    padding-left: 5px;
+    padding-top: 10px;
+    border-radius: 25px;
+   padding-left: 5px;
+   box-shadow: 0px 0px 10px gray;
+   box-shadow: 50px;
+   background-color: #FFF;
+    font-weight: 800;
+}
+.box1 p{
+    height: 30px;
+    width: 150px;
+    color: #FFF;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+}
+.img_nihari2{
+    background-image: url("./pic/box3.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 290px;
+    height: 350px;
+    margin-bottom: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.25);
+    position: relative;
+    border-radius: 15px;
+    top: 5px;
+     margin-left: 15px;
+}
+.price2{
+    position: absolute;
+    top: 290px;
+    left: 140px;
+    width: 100px;
+    border-radius: 25px;
+   padding-left: 5px;
+   box-shadow: 0px 0px 10px gray;
+   box-shadow: 50px;
+    height: 25px;
+    padding-left: 5px;
+    padding-top: 10px;
+   background-color: #FFF;
+    font-weight: 800;
+}
+.box2 p{
+    height: 30px;
+    width: 150px;
+    color: #FFF;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+}
+.img_nihari3{
+    background-image: url("./pic/box3.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 250px;
+    height: 250px;
+    border: 1px solid red;
+    position: relative;
+    border-radius: 15px;
+    top: 5px;
+    margin-left: 10px;
+}
+.price3{
+    position: absolute;
+    top: 290px;
+    left: 150px;
+    width: 100px;
+    border-radius: 25px;
+   padding-left: 5px;
+   box-shadow: 0px 0px 10px gray;
+   box-shadow: 50px;
+   background-color: #FFF;
+   font-weight: 800;
+    height: 25px;
+    padding-left: 5px;
+    padding-top: 5px;
+}
+.box3 p{
+    height: 30px;
+    width: 150px;
+    color: #FFF;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+}
+.bannar1{
+    margin-left: 110px;
+    border-radius: 15px;
+    background-image: url(./pic/baner_NIHARI.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 1250px;
+    height: 250px; 
+}
+.img_nihari0{
+    /* border: 1px solid red; */
+    background-image: url(./pic/box1.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 300px;
+}
+.five{
+    margin-top: 30px;
+    width: 1200px;
+    margin-left: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box_five1{
+    height: 450px;
+    position: relative;
+    width: 320px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.25);
+     /* transition: transform 0.2s ease; */
+     margin-left: 50px;
+     border-radius: 30px;
+}
+:hover .box_five1 {
+    /* transform: scale(1.05); */
+    border: 3px solid orange;
+}
+
+.box_five1_text{
+    position: absolute;
+    top: 230px;
+    position: relative;
+    
+}
+.box_five1_para{
+ color: #000000;
+ text-align: center;
+ font-weight: 800;
+ font-size: xx-large;
+}
+
+.box_five_price{
+    width: 250px;
+    text-align: center;
+    color: orange;
+}
+.btn_nihary button{
+    text-align: center;
+    width: 120px;
+    height: 50px;
+    margin-left:65px;
+    border-radius: 30px;
+    color: white;
+    background-color: orange;
+    outline: none;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: transform 0.2s ease;
+}
+:hover .btn_nihary button {
+    transform: scale(1.05);
+}
+.img_nihari6{
+     background-image: url(./pic/box2.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+.img_nihari7{
+     background-image: url(./pic/box2.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+.img_nihar7{
+    background-image: url(./pic/box2.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+.bannar0{
+    margin-left: 110px;
+    margin-top: 80px;
+    border-radius: 15px;
+    background-image: url(./pic/1697710155-_0006_biryani20piulao.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 1250px;
+    height: 250px; 
+}
+.six{
+    
+    margin-top: 30px;
+    width: 1200px;
+    margin-left: 110px;
+}
+.box_five11{
+    height: 450px;
+    position: relative;
+    width: 320px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.25);
+     /* transition: transform 0.2s ease; */
+     margin-left: 50px;
+     border-radius: 30px;
+}
+.img_nihari10{
+    background-image: url(./pic/logo.webp);
+    background-size: cover;
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    height: 200px;
+    border: 1px solid red;
+}
